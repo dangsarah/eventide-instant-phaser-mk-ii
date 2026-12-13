@@ -123,3 +123,4 @@ User presets save to the Eventide preset folder under your user profile, and the
 Eventide, Instant Phaser, and related marks are trademarks of Eventide Inc. This page describes the Windows plugin from Eventide Audio and does not imply any affiliation beyond the vendor's own product.
 
 <!-- m:f5f30e8eb3 -->
+
